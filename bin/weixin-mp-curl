@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# curl-compatible entry point: requests to the old /mpapi/ HTTP service are executed by the weixin-mp CLI.
+SOURCE="${BASH_SOURCE[0]}"
+while [ -L "$SOURCE" ]; do
+  DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
+  SOURCE="$(readlink "$SOURCE")"
+  [[ $SOURCE != /* ]] && SOURCE="$DIR/$SOURCE"
+done
+DIR="$(cd -P "$(dirname "$SOURCE")" && pwd)"
+exec "$DIR/weixin-mp" curl "$@"
