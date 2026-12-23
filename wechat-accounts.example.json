@@ -1,0 +1,15 @@
+{
+  "default": "account1",
+  "accounts": {
+    "account1": {
+      "name": "示例公众号A",
+      "app_id": "your_app_id",
+      "app_secret": "your_app_secret"
+    },
+    "account2": {
+      "name": "示例公众号B",
+      "app_id": "your_app_id_2",
+      "app_secret": "your_app_secret_2"
+    }
+  }
+}
